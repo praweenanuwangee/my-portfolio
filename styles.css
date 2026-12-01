@@ -189,8 +189,8 @@ body { -webkit-font-smoothing: antialiased; }
 .section-top > div { min-width: 0; }
 .hero { padding: clamp(58px, 7vw, 92px) 0 34px; }
 .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(280px, .8fr); gap: clamp(40px, 7vw, 88px); }
-.portrait-composition { max-width: 420px; justify-self: end; width: 100%; }
-.portrait-frame { height: clamp(300px, 36vw, 430px); }
+.portrait-composition { max-width: 340px; justify-self: end; width: 100%; }
+.portrait-frame { height: auto; aspect-ratio: 3 / 4; }
 .skill-group, .project-card, .research-card, .contact-panel { box-shadow: 0 8px 28px #17243b08; }
 .skill-group { padding: 26px; }
 .project-grid { gap: 22px; }
@@ -209,7 +209,7 @@ body { -webkit-font-smoothing: antialiased; }
 @media (max-width: 900px) {
   .wrap { width: calc(100% - 40px); }
   .hero-grid { grid-template-columns: 1fr; }
-  .portrait-composition { justify-self: start; max-width: 390px; }
+  .portrait-composition { justify-self: start; max-width: 320px; }
 }
 @media (max-width: 620px) {
   .wrap { width: calc(100% - 36px); }
