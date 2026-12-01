@@ -179,3 +179,48 @@ footer { padding: 28px 0; }
   html { scroll-behavior: auto; }
   *, *:before, *:after { animation: none !important; transition: none !important; }
 }
+
+/* Portfolio layout refinements */
+:root { --line: #d9e2ef; }
+body { -webkit-font-smoothing: antialiased; }
+.wrap { width: min(1160px, calc(100% - 64px)); }
+.section { padding: clamp(64px, 8vw, 104px) 0; }
+.section-top { margin-bottom: 42px; }
+.section-top > div { min-width: 0; }
+.hero { padding: clamp(58px, 7vw, 92px) 0 34px; }
+.hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(280px, .8fr); gap: clamp(40px, 7vw, 88px); }
+.portrait-composition { max-width: 420px; justify-self: end; width: 100%; }
+.portrait-frame { height: clamp(300px, 36vw, 430px); }
+.skill-group, .project-card, .research-card, .contact-panel { box-shadow: 0 8px 28px #17243b08; }
+.skill-group { padding: 26px; }
+.project-grid { gap: 22px; }
+.project-card { height: 100%; }
+.project-card:hover { transform: translateY(-2px); }
+.project-details { padding: 28px; }
+.certificate { padding: 24px 0; }
+.certificate h3 { line-height: 1.4; }
+.certificate p { line-height: 1.7; }
+.certificate .button { margin-top: 16px; min-height: 44px; padding: 10px 17px; gap: 10px; }
+.certificate:last-child { border-bottom: 0; }
+#certificates { min-width: 0; }
+#certificates > div:last-child { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 0 24px; box-shadow: 0 8px 28px #17243b08; }
+.education-item { padding-bottom: 8px; }
+.contact-panel { padding: clamp(28px, 5vw, 56px); }
+@media (max-width: 900px) {
+  .wrap { width: calc(100% - 40px); }
+  .hero-grid { grid-template-columns: 1fr; }
+  .portrait-composition { justify-self: start; max-width: 390px; }
+}
+@media (max-width: 620px) {
+  .wrap { width: calc(100% - 36px); }
+  .section { padding: 58px 0; }
+  .section-top { margin-bottom: 28px; }
+  .hero { padding-top: 42px; }
+  .hero-grid { gap: 30px; }
+  .hero-bottom { font-size: 13px; }
+  .project-details { padding: 20px; }
+  #certificates > div:last-child { padding: 0 18px; }
+  .certificate { padding: 20px 0; }
+  .certificate h3 { font-size: 18px; }
+  .contact-bottom { gap: 18px; }
+}
